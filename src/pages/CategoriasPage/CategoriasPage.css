@@ -1,0 +1,6 @@
+/* Estilos específicos de CategoriasPage */
+.row-categoria {
+  display: grid;
+  grid-template-columns: 1fr 160px;
+  gap: 10px;
+}

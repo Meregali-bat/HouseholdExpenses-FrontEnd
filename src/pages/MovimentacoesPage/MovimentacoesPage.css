@@ -1,0 +1,12 @@
+/* Estilos específicos de MovimentacoesPage */
+.row-mov {
+  display: grid;
+  grid-template-columns: 1fr 140px 120px;
+  gap: 10px;
+}
+
+.row-mov-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
